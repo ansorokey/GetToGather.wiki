@@ -12,6 +12,8 @@ This is a full-stack project that emulates the functionality of the site MeetUp 
 
 ## [React-Redux State](https://github.com/ansorokey/GetToGather/wiki/React%E2%80%90Redux-State)
 
+## [User Stories](https://github.com/ansorokey/GetToGather/wiki/User-Stories)
+
 
 
 
