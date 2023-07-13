@@ -1,8 +1,10 @@
 Welcome to the GetToGather wiki!
 
-Api Routes
+## [Api Routes](API-Routes)
 
-Database Schema
+## [Database Schema](Database-Schema)
+
+## [React-Redux State](React-Redux-State)
 
 
 
