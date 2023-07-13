@@ -1,5 +1,15 @@
-`state: {
-   session: {},
-   groups: {},
-   events: {}
+`state = {
+   session: {
+      user: null
+   },
+   groups: {
+      1: {
+         ...
+      }
+   },
+   events: {
+      1: {
+         ...
+      }
+   }
 }`
