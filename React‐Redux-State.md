@@ -1,0 +1,5 @@
+`state: {
+   session: {},
+   groups: {},
+   events: {}
+}`
