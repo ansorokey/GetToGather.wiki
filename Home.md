@@ -1,10 +1,10 @@
 Welcome to the GetToGather wiki!
 
-## [Api Routes](/API-Routes)
+## [Api Routes](https://github.com/ansorokey/GetToGather/wiki/API-Routes)
 
-## [Database Schema](/Database-Schema)
+## [Database Schema](https://github.com/ansorokey/GetToGather/wiki/Database-Schema)
 
-## [React-Redux State](/React-Redux-State)
+## [React-Redux State](https://github.com/ansorokey/GetToGather/wiki/React-Redux-State)
 
 
 
